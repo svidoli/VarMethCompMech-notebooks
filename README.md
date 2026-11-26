@@ -13,6 +13,11 @@ parameters to change.
 
 Each notebook starts with a cell of parameters: change them and run all the cells again.
 
+## MATLAB and Octave
+
+The folder [`matlab/`](matlab/) holds a MATLAB/GNU Octave version of every notebook, one `.m` file each, with the
+same parameters and the same numbers; see its [README](matlab/README.md).
+
 ## Notebooks
 
 | Notebook | Chapter | Subject |
