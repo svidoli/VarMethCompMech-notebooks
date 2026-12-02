@@ -44,9 +44,9 @@ par.U = U; par.H = H; par.L = L; par.grade = 1.6;   % grade: nodes denser toward
 %
 % How the code works.
 % - Element matrix and assembly (vm_p1.m), as in the book, Section "Implementation" of Chapter
-%   6. The affine map x = x_1 + J_T xi sends the reference triangle (0,0), (1,0), (0,1) to the
-%   element; the gradients of the hats are J_T^{-T} times the reference ones, constant, and the
-%   area is |det J_T|/2, so K_T,ij = |det J_T|/2 grad(phi_i).grad(phi_j), with no quadrature.
+%   6. The affine map x = x_1 + J_e xi sends the reference triangle (0,0), (1,0), (0,1) to the
+%   element; the gradients of the hats are J_e^{-T} times the reference ones, constant, and the
+%   area is |det J_e|/2, so K_e,ij = |det J_e|/2 grad(phi_i).grad(phi_j), with no quadrature.
 %   Each triangle contributes nine entries; sparse(I, J, V) adds up the entries with the same
 %   position, and that sum is the assembly.
 % - Load. On an outlet segment of length h, U int phi_h dy = U h (phi_k + phi_(k+1))/2 exactly:

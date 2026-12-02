@@ -178,7 +178,7 @@ function r = solve_rt(P, T, k)
       Am = Am + sparse(TE(:, a), TE(:, b), v, ne, ne);
     end
   end
-  B = sparse(repmat((1:nt)', 3, 1), TE(:), SG(:), nt, ne);    % int_T div N_a = +-1
+  B = sparse(repmat((1:nt)', 3, 1), TE(:), SG(:), nt, ne);    % int_{T_e} div N_E = +-1
   left = bnd & abs(mid(:,1)) < 1e-9; right = bnd & abs(mid(:,1) - 1) < 1e-9;
   keep = find(~(bnd & ~left & ~right));               % drop the edges on the symmetry lines (no flux)
   F = zeros(ne, 1); F(left) = -1.0;                   % -int_{x=0} theta N.n, with theta = 1
